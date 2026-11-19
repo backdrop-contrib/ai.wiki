@@ -1,5 +1,3 @@
-## AI
-
 AI supplies the provider connections, default models, and shared APIs used by
 Backdrop’s AI modules. Start here to connect a provider, then enable the
 features you want.
