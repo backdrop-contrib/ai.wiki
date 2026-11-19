@@ -1,5 +1,3 @@
-# AI Devel
-
 Adds AI-generated sample content to the Devel Generate workflow.
 
 Enable AI Devel, Devel, and Devel Generate. Open **AI Content Generator**

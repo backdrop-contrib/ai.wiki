@@ -1,5 +1,3 @@
-# AI MCP
-
 AI MCP lets a compatible external client discover and call registered AI
 Tools through a configured server.
 

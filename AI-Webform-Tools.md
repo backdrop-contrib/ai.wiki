@@ -1,5 +1,3 @@
-# AI Webform Tools
-
 Registers tools for working with Webform nodes, elements, settings, and
 submissions from an AI Tools integration.
 

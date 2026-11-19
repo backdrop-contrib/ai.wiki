@@ -1,5 +1,3 @@
-# AI Alt Bulk
-
 Generate global alt text on existing image file entities in batches.
 
 Enable AI Alt Bulk, AI Alt, Image Entity Alt, and AI Alt Tools. Configure the

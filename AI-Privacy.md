@@ -1,5 +1,3 @@
-# AI Privacy
-
 Control AI processing in integrations that check the privacy policy. You
 can also redact request and response content from future AI log entries.
 

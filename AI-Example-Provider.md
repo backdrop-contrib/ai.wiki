@@ -1,5 +1,3 @@
-# AI Example Provider
-
 The bundled example is a developer starter for registering a new AI provider.
 It uses local sample data to demonstrate model discovery and the adapter
 interface without making provider requests.

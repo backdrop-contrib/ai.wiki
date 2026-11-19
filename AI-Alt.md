@@ -1,5 +1,3 @@
-# AI Alt
-
 Generates draft alt text for images with a vision-capable model.
 
 1. Enable AI Alt with AI, Image Effects, and Image Effects Color Actions.

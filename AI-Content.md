@@ -1,5 +1,3 @@
-# AI Content
-
 Adds content editing tools for analysis, tone adjustment, summarization,
 title suggestions, and taxonomy suggestions.
 

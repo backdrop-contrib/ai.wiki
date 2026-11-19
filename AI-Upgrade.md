@@ -1,5 +1,3 @@
-# AI Upgrade
-
 Migrate from the older `openai_*` modules to their `ai_*` replacements.
 
 Enable AI Upgrade and open `admin/config/ai/upgrade` with

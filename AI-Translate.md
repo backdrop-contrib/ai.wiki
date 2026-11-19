@@ -1,5 +1,3 @@
-# AI Translate
-
 Create AI-assisted node translations in Backdrop’s node translation sets.
 
 1. Enable AI Translate, Locale, and Content Translation.

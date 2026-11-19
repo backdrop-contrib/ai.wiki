@@ -1,5 +1,3 @@
-# AI Guardrails
-
 Checks text at supported points before or after an AI call. Rules can block
 or redact matching text according to their configured action.
 

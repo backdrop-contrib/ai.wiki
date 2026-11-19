@@ -1,5 +1,3 @@
-# AI Site Context
-
 Add a shared description of your site or guidance to supported AI prompts.
 
 Enable AI Site Context and open `admin/config/ai/ai-site-context` with

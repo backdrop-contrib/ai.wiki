@@ -1,5 +1,3 @@
-# AI Moderation
-
 Evaluate configured content targets using a chat model and a policy profile.
 Moderators review verdicts and content in the moderation interface.
 

@@ -1,5 +1,3 @@
-# AI Rate Limit
-
 Limit how many AI requests can run in a time window across the site, per
 provider, or per user. Limits apply to calls through the shared AI API.
 

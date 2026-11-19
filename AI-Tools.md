@@ -1,5 +1,3 @@
-# AI Tools
-
 AI Tools registers functions that agents and other integrations can ask a
 model to use. Install AI Tools with AI and configure a model that supports
 tool calling.

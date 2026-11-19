@@ -1,5 +1,3 @@
-# AI Paragraphs Tools
-
 Registers tools to discover, read, and build Paragraphs content.
 
 Enable AI Paragraphs Tools, [[AI Tools|AI-Tools]], and Paragraphs. Configure

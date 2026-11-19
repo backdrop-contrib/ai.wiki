@@ -1,5 +1,3 @@
-# AI Usage
-
 Record AI usage, review estimated costs, and optionally set monthly
 budgets.
 

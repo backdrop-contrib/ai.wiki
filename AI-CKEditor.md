@@ -1,5 +1,3 @@
-# AI CKEditor
-
 Adds AI text generation to CKEditor 5. Enable AI CKEditor and configure an AI
 provider with a chat model.
 

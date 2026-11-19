@@ -1,5 +1,3 @@
-# AI Alt Tools
-
 Adds image alt text tools for agents and other AI Tools integrations.
 
 Enable AI Alt Tools and [[AI Tools|AI-Tools]]. Configure a vision-capable

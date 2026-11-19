@@ -1,5 +1,3 @@
-# AI Dblog
-
 Ask AI for a possible explanation of an event in the Database Logging report.
 
 Enable AI Dblog and Database Logging (`dblog`). Select settings at

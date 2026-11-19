@@ -1,5 +1,3 @@
-# AI Explorer
-
 Try a provider from the admin interface before using it in another module.
 
 Enable AI Explorer and grant `access ai explorer`. Open
